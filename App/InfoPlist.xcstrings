@@ -1,0 +1,24 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "NSMicrophoneUsageDescription" : {
+      "comment" : "The system shows this sentence when it asks for the microphone. English: the same as in the build settings.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Die App nimmt Ihre Stimme nur auf, während Sie diktieren, und wandelt sie auf diesem Mac in Text um."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The app records your voice only while you dictate and turns it into text on this Mac."
+          }
+        }
+      }
+    }
+  },
+  "version" : "1.0"
+}

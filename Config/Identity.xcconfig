@@ -1,0 +1,12 @@
+// Names and identifiers of this build.
+//
+// Development builds carry their own name, bundle identifier and helper name, so they never
+// collide with a released LocDict that is installed on the same Mac. The release packaging
+// (scripts/build-app.sh --final) overrides the first three and renames the helper tool.
+APP_NAME = LocDict Next
+APP_EXECUTABLE_NAME = LocDictNext
+APP_BUNDLE_IDENTIFIER = de.locdict.next
+HELPER_NAME = locdict-next
+
+MARKETING_VERSION = 1.0.0
+CURRENT_PROJECT_VERSION = 1

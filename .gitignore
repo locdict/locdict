@@ -1,0 +1,12 @@
+.DS_Store
+.build/
+.derived/
+.derived-release/
+.derived-dev/
+.derived-final/
+.swiftpm/
+xcuserdata/
+*.xcuserstate
+# A signing identity (make-signing-identity.sh) never belongs into the repository.
+*.keychain-db
+keychain-password

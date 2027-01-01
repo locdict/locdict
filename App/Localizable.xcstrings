@@ -1,0 +1,2897 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "%@ can’t insert text yet" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ darf noch keinen Text einfügen"
+          }
+        }
+      }
+    },
+    "%@ could not be loaded." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ konnte nicht geladen werden."
+          }
+        }
+      }
+    },
+    "%@ does not support this language." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ unterstützt diese Sprache nicht."
+          }
+        }
+      }
+    },
+    "%@ gave no result." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ lieferte kein Ergebnis."
+          }
+        }
+      }
+    },
+    "%@ is not installed." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ ist nicht installiert."
+          }
+        }
+      }
+    },
+    "%@ is not ready" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ ist nicht bereit"
+          }
+        }
+      }
+    },
+    "%@ listens only while you dictate. Your words are turned into text on this Mac and are not sent over the internet." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ hört nur zu, während Sie diktieren. Ihre Worte werden auf diesem Mac in Text umgewandelt und nicht über das Internet verschickt."
+          }
+        }
+      }
+    },
+    "%@ uses this to read the text field at your cursor and to insert your dictation there, nothing more." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ liest damit das Textfeld an Ihrem Cursor und fügt dort Ihr Diktat ein, mehr nicht."
+          }
+        }
+      }
+    },
+    "%@ will be downloaded from the internet." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ werden aus dem Internet geladen."
+          }
+        }
+      }
+    },
+    "%@ · %@" : {
+      "shouldTranslate" : false
+    },
+    "%@ · created %@" : {
+      "comment" : "Rights and date of an access",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@ · angelegt am %2$@"
+          }
+        }
+      }
+    },
+    "%@ – Permission Missing" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ – Freigabe fehlt"
+          }
+        }
+      }
+    },
+    "%lld entries added" : {
+      "localizations" : {
+        "de" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld Eintrag hinzugefügt"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld Einträge hinzugefügt"
+                }
+              }
+            }
+          }
+        },
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld entry added"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld entries added"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%lld lines of the list are not understood. Every line needs the form WRONG => RIGHT." : {
+      "localizations" : {
+        "de" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld Zeile der Liste wird nicht verstanden. Jede Zeile braucht die Form FALSCH => RICHTIG."
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld Zeilen der Liste werden nicht verstanden. Jede Zeile braucht die Form FALSCH => RICHTIG."
+                }
+              }
+            }
+          }
+        },
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld line of the list is not understood. Every line needs the form WRONG => RIGHT."
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld lines of the list are not understood. Every line needs the form WRONG => RIGHT."
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%lld." : {
+      "shouldTranslate" : false
+    },
+    "A model turns speech into text. You can choose another one later in the settings under “Dictation”." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ein Modell wandelt Sprache in Text um. Später können Sie in den Einstellungen unter „Diktat“ ein anderes wählen."
+          }
+        }
+      }
+    },
+    "A program is having an audio file transcribed" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ein Programm lässt eine Tondatei transkribieren"
+          }
+        }
+      }
+    },
+    "A program that has an audio file transcribed receives the text. What happens to it there is up to that program." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lässt ein Programm eine Tondatei transkribieren, erhält es den Text. Was dort damit geschieht, bestimmt dieses Programm."
+          }
+        }
+      }
+    },
+    "A small display on screen while you dictate." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kleine Anzeige auf dem Bildschirm beim Diktieren."
+          }
+        }
+      }
+    },
+    "About %@" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Über %@"
+          }
+        }
+      }
+    },
+    "Access Key" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Schlüssel"
+          }
+        }
+      }
+    },
+    "Accessibility" : {
+      "comment" : "Name of the list in System Settings up to macOS 27.2",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bedienungshilfen"
+          }
+        }
+      }
+    },
+    "Adapt text to its surroundings" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Text an die Umgebung anpassen"
+          }
+        }
+      }
+    },
+    "Add" : {
+      "comment" : "Button: add an entry to the word list",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hinzufügen"
+          }
+        }
+      }
+    },
+    "Add Access…" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zugang anlegen …"
+          }
+        }
+      }
+    },
+    "Add Entry…" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Eintrag hinzufügen …"
+          }
+        }
+      }
+    },
+    "After the setup you find %@ in the menu bar at the top of the screen." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nach der Einrichtung finden Sie %@ oben am Bildschirm in der Menüleiste."
+          }
+        }
+      }
+    },
+    "Allowed" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Erlaubt"
+          }
+        }
+      }
+    },
+    "Allowed for some apps" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Für einige Apps erlaubt"
+          }
+        }
+      }
+    },
+    "Allow…" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Erlauben …"
+          }
+        }
+      }
+    },
+    "Another app named LocDict is running." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Eine andere App mit dem Namen LocDict läuft."
+          }
+        }
+      }
+    },
+    "Another app named LocDict is running. If both use the same dictation key, both record." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Eine andere App mit dem Namen LocDict läuft. Verwenden beide dieselbe Diktiertaste, nehmen auch beide auf."
+          }
+        }
+      }
+    },
+    "Argument" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Argument"
+          }
+        }
+      }
+    },
+    "At least one stays selected. Fn works only on Apple keyboards." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mindestens eine bleibt ausgewählt. Fn funktioniert nur mit Apple-Tastaturen."
+          }
+        }
+      }
+    },
+    "Automatic" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Automatisch"
+          }
+        }
+      }
+    },
+    "Automatic (language of the Mac)" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Automatisch (Sprache des Macs)"
+          }
+        }
+      }
+    },
+    "Back" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zurück"
+          }
+        }
+      }
+    },
+    "Cancel" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Abbrechen"
+          }
+        }
+      }
+    },
+    "Check for a New Version…" : {
+      "comment" : "Menu item that opens the web page with the released versions",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nach neuer Version sehen …"
+          }
+        }
+      }
+    },
+    "Checking files" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dateien werden geprüft"
+          }
+        }
+      }
+    },
+    "Choose **Override System Protections** (not “Choose Apps”) and confirm each item with **OK**." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "**Schutzfunktionen des Systems umgehen** wählen (nicht „Apps“) und jeden Punkt mit **OK** bestätigen."
+          }
+        }
+      }
+    },
+    "Clean up text" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Text bereinigen"
+          }
+        }
+      }
+    },
+    "Click **+** below the list and choose **%@**." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Unter der Liste auf **+** klicken und **%@** auswählen."
+          }
+        }
+      }
+    },
+    "Click **Open System Settings** below." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Unten auf **Systemeinstellungen öffnen** klicken."
+          }
+        }
+      }
+    },
+    "Clipboard (⌘V)" : {
+      "comment" : "Way of inserting text",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zwischenablage (⌘V)"
+          }
+        }
+      }
+    },
+    "Clipboard is not available" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zwischenablage ist nicht erreichbar"
+          }
+        }
+      }
+    },
+    "Command" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Befehl"
+          }
+        }
+      }
+    },
+    "Continue" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Weiter"
+          }
+        }
+      }
+    },
+    "Continue Setup…" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Einrichtung fortsetzen …"
+          }
+        }
+      }
+    },
+    "Continue with ⌘V" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Weiter mit ⌘V"
+          }
+        }
+      }
+    },
+    "Continues after “Finish”." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lädt nach „Fertig“ weiter."
+          }
+        }
+      }
+    },
+    "Control + Option" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Control + Wahltaste"
+          }
+        }
+      }
+    },
+    "Controls" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bedienung"
+          }
+        }
+      }
+    },
+    "Copied" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kopiert"
+          }
+        }
+      }
+    },
+    "Copy Key" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Schlüssel kopieren"
+          }
+        }
+      }
+    },
+    "Copy Last Dictation" : {
+      "comment" : "Menu of the menu bar",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Letztes Diktat kopieren"
+          }
+        }
+      }
+    },
+    "Correct technical terms" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fachbegriffe korrigieren"
+          }
+        }
+      }
+    },
+    "Correction" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Korrektur"
+          }
+        }
+      }
+    },
+    "Create" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Anlegen"
+          }
+        }
+      }
+    },
+    "Damaged" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Beschädigt"
+          }
+        }
+      }
+    },
+    "Dictated text is not saved either. Only the latest text stays in memory until the app quits, so that you can copy it again." : {
+      "comment" : "Shown in the released app only",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Auch diktierte Texte werden nicht gespeichert. Nur der letzte Text bleibt im Arbeitsspeicher, bis die App beendet wird. So können Sie ihn noch einmal kopieren."
+          }
+        }
+      }
+    },
+    "Dictation" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Diktat"
+          }
+        }
+      }
+    },
+    "Dictation failed" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Diktat fehlgeschlagen"
+          }
+        }
+      }
+    },
+    "Dictation is incomplete" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Diktat ist unvollständig"
+          }
+        }
+      }
+    },
+    "Dictation key" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Diktiertaste"
+          }
+        }
+      }
+    },
+    "Dictation keys" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Diktiertasten"
+          }
+        }
+      }
+    },
+    "Dictation that stays on this Mac." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Diktieren, das auf diesem Mac bleibt."
+          }
+        }
+      }
+    },
+    "Done" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fertig"
+          }
+        }
+      }
+    },
+    "Download" : {
+      "comment" : "Button: download a model",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Laden"
+          }
+        }
+      }
+    },
+    "Download Again…" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Erneut laden …"
+          }
+        }
+      }
+    },
+    "Download “%@”?" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "„%@“ laden?"
+          }
+        }
+      }
+    },
+    "Downloaded" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Geladen"
+          }
+        }
+      }
+    },
+    "Downloading" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wird geladen"
+          }
+        }
+      }
+    },
+    "Downloading %@…" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ wird heruntergeladen …"
+          }
+        }
+      }
+    },
+    "Download…" : {
+      "comment" : "Button: download a model",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Laden …"
+          }
+        }
+      }
+    },
+    "Edit List…" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Liste bearbeiten …"
+          }
+        }
+      }
+    },
+    "Enter both where the program asks for an MCP server." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tragen Sie beides dort ein, wo das Programm nach einem MCP-Server fragt."
+          }
+        }
+      }
+    },
+    "Entries from a file" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Einträge aus einer Datei"
+          }
+        }
+      }
+    },
+    "Entries: %lld" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Einträge: %lld"
+          }
+        }
+      }
+    },
+    "Environment variable" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Umgebungsvariable"
+          }
+        }
+      }
+    },
+    "Finish" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fertig"
+          }
+        }
+      }
+    },
+    "Fixed rules, no AI: like “Light”, plus a capital letter after each sentence. A spoken “new line” or “new paragraph” becomes a line break." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Feste Regeln, keine KI: wie „Leicht“, dazu Großbuchstabe nach jedem Satz. Gesprochenes „neue Zeile“ und „neuer Absatz“ wird zum Umbruch."
+          }
+        }
+      }
+    },
+    "Fixed rules, no AI: spaces, capital letter at the start, final period. The words stay as they are." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Feste Regeln, keine KI: Leerzeichen, Großbuchstabe am Anfang, Punkt am Ende. Die Wörter bleiben, wie sie sind."
+          }
+        }
+      }
+    },
+    "Fn (Globe)" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fn (Globus)"
+          }
+        }
+      }
+    },
+    "Fn + Command" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fn + Befehlstaste"
+          }
+        }
+      }
+    },
+    "Fn + Control" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fn + Control"
+          }
+        }
+      }
+    },
+    "Fn + Option" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fn + Wahltaste"
+          }
+        }
+      }
+    },
+    "For an AI Program (MCP)" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Für ein KI-Programm (MCP)"
+          }
+        }
+      }
+    },
+    "for example git hup" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "z. B. git hup"
+          }
+        }
+      }
+    },
+    "for example GitHub" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "z. B. GitHub"
+          }
+        }
+      }
+    },
+    "General" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Allgemein"
+          }
+        }
+      }
+    },
+    "Heard" : {
+      "comment" : "Word list: what the recognition writes",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gehört"
+          }
+        }
+      }
+    },
+    "Hide Window" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fenster ausblenden"
+          }
+        }
+      }
+    },
+    "Hold" : {
+      "comment" : "Mode of the trigger key",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Halten"
+          }
+        }
+      }
+    },
+    "Hold the dictation key, say a sentence, and let go of the key." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Halten Sie die Diktiertaste, sprechen Sie einen Satz und lassen Sie die Taste los."
+          }
+        }
+      }
+    },
+    "How it should be." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "So soll es im Text stehen."
+          }
+        }
+      }
+    },
+    "If both use the same dictation key, both record." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Verwenden beide dieselbe Diktiertaste, nehmen auch beide auf."
+          }
+        }
+      }
+    },
+    "Import List…" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Liste einlesen …"
+          }
+        }
+      }
+    },
+    "In addition, macOS keeps prepared copies of the downloaded models in its cache for this app. They can take several gigabytes." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zusätzlich hält macOS aufbereitete Kopien der geladenen Modelle in seinem Zwischenspeicher für diese App. Sie können mehrere Gigabyte groß sein."
+          }
+        }
+      }
+    },
+    "In System Settings:" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "In den Systemeinstellungen:"
+          }
+        }
+      }
+    },
+    "In use" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "In Verwendung"
+          }
+        }
+      }
+    },
+    "Input Monitoring" : {
+      "comment" : "Name of the list in System Settings",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Eingabeüberwachung"
+          }
+        }
+      }
+    },
+    "Insert Text" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Text einfügen"
+          }
+        }
+      }
+    },
+    "Insert text by" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Einfüge-Art"
+          }
+        }
+      }
+    },
+    "Inserts the text into other apps." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fügt den Text in andere Apps ein."
+          }
+        }
+      }
+    },
+    "Interface for programs" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Schnittstelle für Programme"
+          }
+        }
+      }
+    },
+    "Interface language" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sprache der Oberfläche"
+          }
+        }
+      }
+    },
+    "Internet" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Internet"
+          }
+        }
+      }
+    },
+    "It also keeps a log of events without any text (times, durations, model, errors) in the files log.txt and log.previous.txt in the same folder." : {
+      "comment" : "Shown in development versions only",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Außerdem führt sie ein Protokoll von Ereignissen ohne Text (Zeitpunkte, Dauer, Modell, Fehler) in den Dateien log.txt und log.previous.txt im selben Ordner."
+          }
+        }
+      }
+    },
+    "It stays in effect until the app quits. A removed access would work again after the next start." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sie gilt, bis die App beendet wird. Ein entfernter Zugang wäre nach dem nächsten Start wieder gültig."
+          }
+        }
+      }
+    },
+    "Language" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sprache"
+          }
+        }
+      }
+    },
+    "Language pack missing" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sprachpaket fehlt"
+          }
+        }
+      }
+    },
+    "Later" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Später"
+          }
+        }
+      }
+    },
+    "Lets the app notice the dictation key while another app is in front. Only needed if the key does not respond there." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lässt die App die Diktiertaste auch bemerken, wenn eine andere App vorn ist. Nur nötig, falls die Taste dort nicht reagiert."
+          }
+        }
+      }
+    },
+    "License" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lizenz"
+          }
+        }
+      }
+    },
+    "Light" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Leicht"
+          }
+        }
+      }
+    },
+    "Loading %@…" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ wird geladen …"
+          }
+        }
+      }
+    },
+    "macOS downloads the language pack for the language you dictate in." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "macOS lädt das Sprachpaket für die Sprache, in der Sie diktieren."
+          }
+        }
+      }
+    },
+    "macOS forgets what you allowed %@. The app then starts again, and you allow everything anew." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "macOS vergisst, was Sie %@ erlaubt haben. Danach startet die App neu, und Sie erlauben alles noch einmal."
+          }
+        }
+      }
+    },
+    "macOS shows red warnings about everything this would allow. %@ uses it to read the text field at your cursor and to insert your dictation there, nothing more." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "macOS warnt dabei in Rot vor allem, was damit möglich wäre. %@ liest damit das Textfeld an Ihrem Cursor und fügt dort Ihr Diktat ein, mehr nicht."
+          }
+        }
+      }
+    },
+    "Manage Models…" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Modelle verwalten …"
+          }
+        }
+      }
+    },
+    "Matches capitalization and spaces to the text at the cursor." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Passt Großschreibung und Leerzeichen an den Text am Cursor an."
+          }
+        }
+      }
+    },
+    "Menu: Copy Last Dictation" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Menü: Letztes Diktat kopieren"
+          }
+        }
+      }
+    },
+    "Microphone" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mikrofon"
+          }
+        }
+      }
+    },
+    "Microphone could not be started" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mikrofon konnte nicht gestartet werden"
+          }
+        }
+      }
+    },
+    "Microphone does not respond" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mikrofon antwortet nicht"
+          }
+        }
+      }
+    },
+    "Microphone is not allowed" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mikrofon ist nicht freigegeben"
+          }
+        }
+      }
+    },
+    "Microphone was disconnected" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mikrofon wurde getrennt"
+          }
+        }
+      }
+    },
+    "Missing parts are marked with ***." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fehlende Stellen sind mit *** markiert."
+          }
+        }
+      }
+    },
+    "Mode" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Modus"
+          }
+        }
+      }
+    },
+    "Model" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Modell"
+          }
+        }
+      }
+    },
+    "Model in use" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Verwendetes Modell"
+          }
+        }
+      }
+    },
+    "Model is still loading…" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Modell lädt noch …"
+          }
+        }
+      }
+    },
+    "Models" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Modelle"
+          }
+        }
+      }
+    },
+    "More models" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Weitere Modelle"
+          }
+        }
+      }
+    },
+    "Mute other sound while dictating" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ton stummschalten während des Diktats"
+          }
+        }
+      }
+    },
+    "Name" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Name"
+          }
+        }
+      }
+    },
+    "Name of the program" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Name des Programms"
+          }
+        }
+      }
+    },
+    "Needs a newer macOS" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Benötigt ein neueres macOS"
+          }
+        }
+      }
+    },
+    "Needs more memory" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Benötigt mehr Arbeitsspeicher"
+          }
+        }
+      }
+    },
+    "New Access" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Neuer Zugang"
+          }
+        }
+      }
+    },
+    "New dictation was not recorded" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Neues Diktat wurde nicht aufgenommen"
+          }
+        }
+      }
+    },
+    "New Entry" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Neuer Eintrag"
+          }
+        }
+      }
+    },
+    "No entries were found in the file." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "In der Datei wurden keine Einträge gefunden."
+          }
+        }
+      }
+    },
+    "No microphone found" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kein Mikrofon gefunden"
+          }
+        }
+      }
+    },
+    "No model is installed" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kein Modell installiert"
+          }
+        }
+      }
+    },
+    "No text recognized" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kein Text erkannt"
+          }
+        }
+      }
+    },
+    "Not allowed" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nicht erlaubt"
+          }
+        }
+      }
+    },
+    "Not available" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nicht verfügbar"
+          }
+        }
+      }
+    },
+    "Not connected" : {
+      "comment" : "The chosen microphone is not plugged in",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nicht verbunden"
+          }
+        }
+      }
+    },
+    "Not enough free space for the download." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Für den Download ist nicht genug Platz frei."
+          }
+        }
+      }
+    },
+    "Nothing was recorded" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nichts aufgenommen"
+          }
+        }
+      }
+    },
+    "Off" : {
+      "comment" : "Clean up text: no cleaning up",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aus"
+          }
+        }
+      }
+    },
+    "One entry per line: wrong => right. A line that starts with # is a note." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Je Zeile ein Eintrag: falsch => richtig. Eine Zeile, die mit # beginnt, ist eine Notiz."
+          }
+        }
+      }
+    },
+    "Only adds what is missing; your own entries stay as they are.\nOne entry per line: wrong => right" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ergänzt nur, was fehlt; Ihre eigenen Einträge bleiben unverändert.\nJe Zeile ein Eintrag: falsch => richtig"
+          }
+        }
+      }
+    },
+    "Only in this development version" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nur in dieser Entwicklungsfassung"
+          }
+        }
+      }
+    },
+    "Only programs with an access key can use the app." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nur Programme mit einem Zugang können die App nutzen."
+          }
+        }
+      }
+    },
+    "Open at login" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bei Anmeldung starten"
+          }
+        }
+      }
+    },
+    "Open System Settings" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Systemeinstellungen öffnen"
+          }
+        }
+      }
+    },
+    "Other programs" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Andere Programme"
+          }
+        }
+      }
+    },
+    "Part of macOS" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Teil von macOS"
+          }
+        }
+      }
+    },
+    "Permissions" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Freigaben"
+          }
+        }
+      }
+    },
+    "Please connect a microphone." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bitte schließen Sie ein Mikrofon an."
+          }
+        }
+      }
+    },
+    "Please try again." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bitte versuchen Sie es noch einmal."
+          }
+        }
+      }
+    },
+    "Position and size" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Platz und Größe"
+          }
+        }
+      }
+    },
+    "Prefer built-in microphone" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Eingebautes Mikrofon bevorzugen"
+          }
+        }
+      }
+    },
+    "Preparing model…" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Modell wird vorbereitet …"
+          }
+        }
+      }
+    },
+    "Press once to start and again to stop." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Einmal drücken startet, noch einmal drücken beendet."
+          }
+        }
+      }
+    },
+    "Press the dictation key, say a sentence, and press the key again." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Drücken Sie die Diktiertaste, sprechen Sie einen Satz und drücken Sie die Taste noch einmal."
+          }
+        }
+      }
+    },
+    "Privacy" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Datenschutz"
+          }
+        }
+      }
+    },
+    "Processing…" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Verarbeitet …"
+          }
+        }
+      }
+    },
+    "Quit" : {
+      "comment" : "Menu item that quits the app",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Beenden"
+          }
+        }
+      }
+    },
+    "Read along in a small window. The text is inserted when you finish." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zum Mitlesen in einem kleinen Fenster. Eingefügt wird erst am Ende."
+          }
+        }
+      }
+    },
+    "Recognized with %@" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Erkannt mit %@"
+          }
+        }
+      }
+    },
+    "Recommended" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Empfohlen"
+          }
+        }
+      }
+    },
+    "Recommended · %@ from the internet" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Empfohlen · %@ aus dem Internet"
+          }
+        }
+      }
+    },
+    "Recording and speech recognition happen on this Mac only. The app sends neither your voice nor your text over the internet." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aufnahme und Spracherkennung laufen nur auf diesem Mac. Die App schickt weder Ihre Stimme noch Ihren Text über das Internet."
+          }
+        }
+      }
+    },
+    "Recording was stopped" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aufnahme wurde beendet"
+          }
+        }
+      }
+    },
+    "Recordings are not saved." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aufnahmen werden nicht gespeichert."
+          }
+        }
+      }
+    },
+    "Recording…" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nimmt auf …"
+          }
+        }
+      }
+    },
+    "Records as long as you hold the key." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nimmt auf, solange Sie die Taste halten."
+          }
+        }
+      }
+    },
+    "Records your dictation." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nimmt Ihr Diktat auf."
+          }
+        }
+      }
+    },
+    "Remove" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Entfernen"
+          }
+        }
+      }
+    },
+    "Remove the access “%@”?" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zugang „%@“ entfernen?"
+          }
+        }
+      }
+    },
+    "Remove “%@”?" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "„%@“ entfernen?"
+          }
+        }
+      }
+    },
+    "Remove…" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Entfernen …"
+          }
+        }
+      }
+    },
+    "Removing…" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wird entfernt …"
+          }
+        }
+      }
+    },
+    "Replaces misheard words using your own list." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ersetzt falsch erkannte Wörter anhand Ihrer eigenen Liste."
+          }
+        }
+      }
+    },
+    "Reset and Restart" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zurücksetzen und neu starten"
+          }
+        }
+      }
+    },
+    "Reset Permissions…" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Freigaben zurücksetzen …"
+          }
+        }
+      }
+    },
+    "Reset the permissions of %@?" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Freigaben von %@ zurücksetzen?"
+          }
+        }
+      }
+    },
+    "Right Command ⌘" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rechte Befehlstaste ⌘"
+          }
+        }
+      }
+    },
+    "Right Option ⌥" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rechte Wahltaste ⌥"
+          }
+        }
+      }
+    },
+    "Right Shift ⇧" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rechte Umschalttaste ⇧"
+          }
+        }
+      }
+    },
+    "Save" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sichern"
+          }
+        }
+      }
+    },
+    "Settings: Dictation, Manage Models…" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Einstellungen: Diktat, Modelle verwalten …"
+          }
+        }
+      }
+    },
+    "Settings: General, Permissions" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Einstellungen: Allgemein, Freigaben"
+          }
+        }
+      }
+    },
+    "Settings…" : {
+      "comment" : "Menu item that opens the settings window",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Einstellungen …"
+          }
+        }
+      }
+    },
+    "Show status indicator" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Statusanzeige einblenden"
+          }
+        }
+      }
+    },
+    "Show text while you speak" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Text beim Sprechen anzeigen"
+          }
+        }
+      }
+    },
+    "Show Window" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fenster einblenden"
+          }
+        }
+      }
+    },
+    "Shown only this once. Enter the key in the program’s setup as this environment variable." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wird nur dieses eine Mal gezeigt. Tragen Sie den Schlüssel in der Einrichtung des Programms als diese Umgebungsvariable ein."
+          }
+        }
+      }
+    },
+    "Size" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Größe"
+          }
+        }
+      }
+    },
+    "Sounds at start and stop" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Signaltöne bei Start und Stopp"
+          }
+        }
+      }
+    },
+    "Status and the list of models are always included." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zustand und Modell-Liste gehören immer dazu."
+          }
+        }
+      }
+    },
+    "Status, models" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zustand, Modelle"
+          }
+        }
+      }
+    },
+    "Status, models, audio files" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zustand, Modelle, Tondateien"
+          }
+        }
+      }
+    },
+    "Step %lld of %lld" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Schritt %1$lld von %2$lld"
+          }
+        }
+      }
+    },
+    "System" : {
+      "comment" : "Interface language: same as the system",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "System"
+          }
+        }
+      }
+    },
+    "System & App Protection Override" : {
+      "comment" : "Name of the list in System Settings since macOS 27.3",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Umgehen von Schutzfunktionen für System und Apps"
+          }
+        }
+      }
+    },
+    "System default" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Systemstandard"
+          }
+        }
+      }
+    },
+    "System Settings…" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Systemeinstellungen …"
+          }
+        }
+      }
+    },
+    "Text could not be inserted" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Text konnte nicht eingefügt werden"
+          }
+        }
+      }
+    },
+    "Text is ready (⌘V)" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Text liegt bereit (⌘V)"
+          }
+        }
+      }
+    },
+    "Text of the test dictation" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Text des Probediktats"
+          }
+        }
+      }
+    },
+    "Text Preview" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Textvorschau"
+          }
+        }
+      }
+    },
+    "Text shown" : {
+      "comment" : "Read aloud only: name of the switch between privacy, license and third-party notices",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Angezeigter Text"
+          }
+        }
+      }
+    },
+    "Text size" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Schriftgröße"
+          }
+        }
+      }
+    },
+    "The access could not be created. Please try again." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Der Zugang konnte nicht angelegt werden. Bitte versuchen Sie es noch einmal."
+          }
+        }
+      }
+    },
+    "The app connects to the internet for one purpose only: to download a speech model from huggingface.co. It does so when you ask for it, or when the model you use is missing. As with every download, the provider sees your IP address." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Die App geht nur für einen Zweck ins Internet: Sie lädt ein Sprachmodell von huggingface.co. Das geschieht, wenn Sie es wünschen oder wenn das verwendete Modell fehlt. Wie bei jedem Laden aus dem Internet sieht der Anbieter Ihre IP‑Adresse."
+          }
+        }
+      }
+    },
+    "The app did not accept the text." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Die App hat den Text nicht angenommen."
+          }
+        }
+      }
+    },
+    "The app did not come to the front." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Die App kam nicht in den Vordergrund."
+          }
+        }
+      }
+    },
+    "The app is no longer open." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Die App ist nicht mehr geöffnet."
+          }
+        }
+      }
+    },
+    "The app types your dictation into the app you are working in. If you choose “Clipboard (⌘V)” in the settings instead, it puts the text on the clipboard for a moment and then puts back what was there before. If the text cannot be inserted, for example because the permission is missing, the app puts it on the clipboard, where it stays until something else is copied." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Die App tippt Ihr Diktat in die App, in der Sie arbeiten. Wählen Sie in den Einstellungen stattdessen „Zwischenablage (⌘V)“, legt sie den Text für einen Moment in die Zwischenablage und stellt danach wieder her, was vorher dort lag. Lässt sich der Text nicht einfügen, etwa weil die Freigabe fehlt, legt die App ihn in die Zwischenablage; dort bleibt er, bis etwas anderes kopiert wird."
+          }
+        }
+      }
+    },
+    "The cursor is in a different field." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Der Cursor steht in einem anderen Feld."
+          }
+        }
+      }
+    },
+    "The download did not work. Please check the internet connection." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Das Laden hat nicht geklappt. Bitte prüfen Sie die Internetverbindung."
+          }
+        }
+      }
+    },
+    "The first time this can take half a minute." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Beim ersten Mal kann das eine halbe Minute dauern."
+          }
+        }
+      }
+    },
+    "The interface for other programs is off until you turn it on in the settings. It works only on this Mac and only with an access key." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Die Schnittstelle für andere Programme ist aus, bis Sie sie in den Einstellungen einschalten. Sie arbeitet nur auf diesem Mac und nur mit einem Schlüssel."
+          }
+        }
+      }
+    },
+    "The language pack for Apple’s speech recognition is downloaded by macOS." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Das Sprachpaket für Apples Spracherkennung lädt macOS."
+          }
+        }
+      }
+    },
+    "The language pack is needed before you can dictate." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zum Diktieren wird erst das Sprachpaket benötigt."
+          }
+        }
+      }
+    },
+    "The list already has these entries." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Die Liste enthält diese Einträge schon."
+          }
+        }
+      }
+    },
+    "The list cannot be read at the moment." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Die Liste lässt sich im Moment nicht lesen."
+          }
+        }
+      }
+    },
+    "The list could not be changed." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Die Liste konnte nicht geändert werden."
+          }
+        }
+      }
+    },
+    "The maximum length was reached." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Die Höchstdauer ist erreicht."
+          }
+        }
+      }
+    },
+    "The microphone is not allowed yet. Go back to step 1 to allow it." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Das Mikrofon ist noch nicht erlaubt. Gehen Sie zurück zu Schritt 1, um es zu erlauben."
+          }
+        }
+      }
+    },
+    "The microphone was not ready yet." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Das Mikrofon war noch nicht bereit."
+          }
+        }
+      }
+    },
+    "The model could not be loaded." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Das Modell konnte nicht geladen werden."
+          }
+        }
+      }
+    },
+    "The model does not support this language." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Das Modell unterstützt diese Sprache nicht."
+          }
+        }
+      }
+    },
+    "The model is not installed." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Das Modell ist nicht installiert."
+          }
+        }
+      }
+    },
+    "The permission to insert text is missing." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Die Freigabe zum Einfügen fehlt."
+          }
+        }
+      }
+    },
+    "The previous clipboard is restored afterwards." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Der vorherige Inhalt wird danach wiederhergestellt."
+          }
+        }
+      }
+    },
+    "The previous one was still being processed." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Das vorige wurde noch verarbeitet."
+          }
+        }
+      }
+    },
+    "The program can no longer use this app." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Das Programm kann diese App dann nicht mehr nutzen."
+          }
+        }
+      }
+    },
+    "The recognition gave no result." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Die Erkennung lieferte kein Ergebnis."
+          }
+        }
+      }
+    },
+    "The recording ended early." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Die Aufnahme endete vorzeitig."
+          }
+        }
+      }
+    },
+    "The text goes to the clipboard. After speaking, press **⌘V** here." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Der Text kommt in die Zwischenablage. Drücken Sie nach dem Sprechen hier **⌘V**."
+          }
+        }
+      }
+    },
+    "The text goes to this program and can get onto the internet from there." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Der Text geht an dieses Programm und kann von dort ins Internet gelangen."
+          }
+        }
+      }
+    },
+    "The text stays as it was recognized." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Der Text bleibt so, wie er erkannt wurde."
+          }
+        }
+      }
+    },
+    "The window always appears where you last placed it, at the size you gave it." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Das Fenster erscheint immer dort und so groß, wie Sie es zuletzt hingelegt haben."
+          }
+        }
+      }
+    },
+    "There is an entry for “%@” already. Change it with “Edit List…”." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Für „%@“ gibt es schon einen Eintrag. Ändern Sie ihn über „Liste bearbeiten …“."
+          }
+        }
+      }
+    },
+    "There is no account and no advertising, and the app sends nothing about how you use it." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Es gibt kein Konto und keine Werbung, und die App verschickt nichts darüber, wie Sie sie nutzen."
+          }
+        }
+      }
+    },
+    "Third-Party Notices" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fremde Bestandteile"
+          }
+        }
+      }
+    },
+    "This is a development version." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dies ist eine Entwicklungsfassung."
+          }
+        }
+      }
+    },
+    "This model detects the language itself." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dieses Modell erkennt die Sprache selbst."
+          }
+        }
+      }
+    },
+    "This version saves the text of every dictation in the files texts.txt and texts.previous.txt, to check the correction. They are in the app’s folder and stay on this Mac." : {
+      "comment" : "Shown in development versions only",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Diese Fassung speichert den Text jedes Diktats in den Dateien texts.txt und texts.previous.txt, um die Korrektur zu prüfen. Sie liegen im Ordner der App und bleiben auf diesem Mac."
+          }
+        }
+      }
+    },
+    "Thorough" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gründlich"
+          }
+        }
+      }
+    },
+    "To let %@ insert text by itself:" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Damit %@ künftig selbst einfügt:"
+          }
+        }
+      }
+    },
+    "Toggle" : {
+      "comment" : "Mode of the trigger key",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Umschalten"
+          }
+        }
+      }
+    },
+    "Transcribe audio files" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tondateien transkribieren"
+          }
+        }
+      }
+    },
+    "Try Again" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Erneut versuchen"
+          }
+        }
+      }
+    },
+    "Try It Out" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Probediktat"
+          }
+        }
+      }
+    },
+    "Turn on **%@** in the list. If it is missing, add it with **+**." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "**%@** in der Liste einschalten. Fehlt es dort, über **+** hinzufügen."
+          }
+        }
+      }
+    },
+    "Typing" : {
+      "comment" : "Way of inserting text",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tippen"
+          }
+        }
+      }
+    },
+    "Use" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Verwenden"
+          }
+        }
+      }
+    },
+    "Uses more energy, but is more accurate" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Höherer Energieverbrauch, aber genauer"
+          }
+        }
+      }
+    },
+    "Uses the clipboard only if typing is not possible." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nutzt die Zwischenablage nur, wenn das Tippen nicht geht."
+          }
+        }
+      }
+    },
+    "Version %@ (%@)" : {
+      "comment" : "Version and build number",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Version %1$@ (%2$@)"
+          }
+        }
+      }
+    },
+    "Volume" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lautstärke"
+          }
+        }
+      }
+    },
+    "What is saved on this Mac" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Was auf diesem Mac gespeichert wird"
+          }
+        }
+      }
+    },
+    "What the recognition gets wrong." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "So schreibt es die Erkennung falsch."
+          }
+        }
+      }
+    },
+    "Wireless headphones often start with a delay." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kabellose Kopfhörer starten oft verzögert."
+          }
+        }
+      }
+    },
+    "With this permission, %@ types your text into the app where your cursor is. Without it, the text goes to the clipboard and you press **⌘V** (Command + V)." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mit dieser Freigabe tippt %@ den Text für Sie in die App, in der Ihr Cursor steht. Ohne sie liegt der Text in der Zwischenablage, und Sie drücken **⌘V** (Befehlstaste + V)."
+          }
+        }
+      }
+    },
+    "Without the microphone you cannot dictate. Turn on %@ in the list in System Settings." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ohne Mikrofon können Sie nicht diktieren. Schalten Sie %@ in der Liste der Systemeinstellungen ein."
+          }
+        }
+      }
+    },
+    "Word list" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fachwörter-Liste"
+          }
+        }
+      }
+    },
+    "Written" : {
+      "comment" : "Word list: what should be written",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Geschrieben"
+          }
+        }
+      }
+    },
+    "You can download it again at any time." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sie können es jederzeit wieder laden."
+          }
+        }
+      }
+    },
+    "Your dictation is on the clipboard. Paste it with **⌘V** (Command + V)." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ihr Diktat liegt in der Zwischenablage. Fügen Sie es mit **⌘V** (Befehlstaste + V) ein."
+          }
+        }
+      }
+    },
+    "Your last change could not be saved." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ihre letzte Änderung konnte nicht gespeichert werden."
+          }
+        }
+      }
+    },
+    "Your settings, your word list, the downloaded models, and the accesses you create for other programs are in this folder:" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ihre Einstellungen, Ihre Fachwörter-Liste, die geladenen Modelle und die Zugänge, die Sie für andere Programme anlegen, liegen in diesem Ordner:"
+          }
+        }
+      }
+    },
+    "Your text appears here while you speak. Move the window to its place and drag an edge to resize it." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hier erscheint Ihr Text, während Sie sprechen. Schieben Sie das Fenster an seinen Platz und ziehen Sie es am Rand auf die passende Größe."
+          }
+        }
+      }
+    },
+    "Your text appears here." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ihr Text erscheint hier."
+          }
+        }
+      }
+    },
+    "Your voice and your text" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ihre Stimme und Ihr Text"
+          }
+        }
+      }
+    }
+  },
+  "version" : "1.0"
+}
