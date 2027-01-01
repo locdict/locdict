@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LocDict – Your Mac types what you say</title>
+<meta name="description" content="Hold a key, talk, let go. Your words appear in your email, your letter or your message. Everything stays on your Mac. Free and open source, for Macs with an Apple chip.">
+<meta name="color-scheme" content="dark">
+<meta property="og:type" content="website">
+<meta property="og:title" content="LocDict – Your Mac types what you say">
+<meta property="og:url" content="https://locdict.com/">
+<meta property="og:image" content="https://locdict.com/bilder/name.jpg">
+<link rel="icon" type="image/png" href="bilder/icon.png">
+<style>
+:root{--grund:#080d16;--text:#e9edf3;--leise:#a7b2c2;--linie:#212c3d;--gelb:#ffc21c}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--grund);color:var(--text);font:18px/1.5 "Helvetica Neue",Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased}
+body.de [lang=en],body.en [lang=de]{display:none!important}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:3px solid var(--gelb);outline-offset:4px}
+img{display:block;max-width:100%}
+.breit{max-width:1300px;margin:0 auto;padding:0 40px}
+header{border-bottom:1px solid var(--linie)}
+header .breit{height:72px;display:flex;align-items:center;gap:28px;font-size:16px}
+header b{font-size:20px;margin-right:auto;white-space:nowrap}
+header a,.sprache button{color:var(--leise)}
+header a:hover,.sprache button:hover{color:var(--text)}
+.sprache{display:flex;gap:4px}
+.sprache button{font:inherit;background:none;border:0;border-bottom:2px solid transparent;padding:8px;cursor:pointer}
+.sprache button[aria-pressed=true]{color:var(--text);border-color:var(--gelb)}
+h1{font-size:clamp(34px,5vw,56px);line-height:1.1;font-weight:700;letter-spacing:-.012em;text-wrap:balance}
+.kopf{display:flex;align-items:center;gap:22px;padding-top:56px}.kopf img{width:92px;height:92px;border-radius:21px}
+.satz{font-size:clamp(22px,2.8vw,32px);line-height:1.3;margin:20px 0 0;max-width:900px;text-wrap:balance}
+.fest{display:flex;flex-wrap:wrap;gap:6px 36px;margin:14px 0 0;color:var(--gelb);font-weight:700;font-size:clamp(20px,2.2vw,26px);line-height:1.3}
+.bild{width:100%;height:auto;border-radius:6px}
+.felder{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:36px}
+.feld{border:1px solid var(--linie);border-radius:8px;padding:26px;display:flex;gap:22px}.feld img{width:72px;height:72px;border-radius:16px;flex:none}.feld p{color:var(--leise);margin:4px 0 18px}
+.knopf{display:inline-block;background:var(--gelb);color:#1a1204;font-weight:700;border-radius:7px;padding:12px 24px}.knopf:hover{filter:brightness(1.08)}.knopf.zweit{background:none;color:var(--gelb);box-shadow:inset 0 0 0 1.5px var(--gelb)}
+.klein{color:var(--leise);font-size:16px;margin-top:16px}
+section{border-top:1px solid var(--linie);margin-top:72px;padding-top:44px}
+h2{font-size:clamp(26px,3.4vw,38px);line-height:1.15;letter-spacing:-.01em;text-wrap:balance}h3{font-size:22px;line-height:1.3}
+section>p{color:var(--leise);max-width:820px;margin-top:12px}
+.drei{display:grid;grid-template-columns:repeat(3,1fr);gap:36px;margin:30px 0 0}.drei p{color:var(--leise);margin-top:6px}
+ol{margin:26px 0 0 1.3em;max-width:860px}ol li{padding:0 0 16px 8px;color:var(--leise)}ol b{color:var(--text)}ol li::marker{color:var(--gelb);font-weight:700}
+.paar{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:28px}figcaption{color:var(--leise);font-size:16px;margin-top:10px}
+.foto{max-width:460px}.foto a{display:block}.feld .handy{display:none;font-size:16px;margin:12px 0 0}.paar ol{margin-top:0}
+details{border-bottom:1px solid var(--linie)}summary{padding:20px 0;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:20px}summary::-webkit-details-marker{display:none}summary::after{content:"+";color:var(--gelb);font-size:26px;line-height:1}details[open] summary::after{content:"–"}
+.geraete{list-style:none;max-width:760px;margin-top:22px;border-top:1px solid var(--linie)}.geraete li{display:flex;justify-content:space-between;gap:20px;padding:13px 0;border-bottom:1px solid var(--linie)}.geraete span{color:var(--leise);text-align:right}
+.inhalt{color:var(--leise);max-width:860px;padding-bottom:24px}.inhalt p+p{margin-top:10px}.inhalt b{color:var(--text)}.inhalt a,section>p a{color:var(--gelb)}
+footer{color:var(--leise);font-size:16px;padding:36px 0 56px}
+@media (max-width:760px){.kopf{padding-top:36px;gap:16px}.kopf img{width:68px;height:68px;border-radius:15px}.felder,.drei,.paar{grid-template-columns:1fr;gap:22px}.feld{padding:20px;gap:16px}.feld img{width:56px;height:56px;border-radius:13px}section{margin-top:52px;padding-top:34px}}
+@media (max-width:500px){header .breit{gap:12px}.sprache{gap:0}.feld .handy{display:block}}
+</style>
+</head>
+<body class="en">
+<header><div class="breit"><b>LocDict</b>
+<a class="gh" href="https://github.com/locdict/locdict">GitHub</a>
+<span class="sprache"><button type="button" data-l="en" aria-pressed="true">English</button><button type="button" data-l="de" aria-pressed="false">Deutsch</button></span></div></header>
+<main class="breit">
+<div class="kopf"><img src="bilder/icon.png" alt=""><h1>LocDict</h1></div>
+<p class="satz" lang="en">Your Mac types what you say. Hold a key, talk, let go. Your words appear.</p><p class="satz" lang="de">Ihr Mac schreibt, was Sie sagen. Taste halten, Satz sprechen, loslassen: Der Satz steht da.</p>
+<p class="fest" lang="en"><span>Stays on your Mac</span><span>Free and open source</span></p><p class="fest" lang="de"><span>Alles lokal!</span><span>Frei und Open Source</span></p>
+<div class="paar" lang="en"><img class="bild" src="bilder/sprechen-en.jpg" alt="A MacBook with an empty text window, below it the “Recording…” indicator and a sound wave; the right Option key is glowing"><img class="bild" src="bilder/satz-en.jpg" alt="The same MacBook, the text window now says “Let’s meet tomorrow at eight.”"></div><div class="paar" lang="de"><img class="bild" src="bilder/sprechen-de.jpg" alt="Ein MacBook mit leerem Textfenster, darunter die Anzeige „Nimmt auf …“ und eine Sprachwelle; die rechte Wahltaste leuchtet"><img class="bild" src="bilder/satz-de.jpg" alt="Dasselbe MacBook, im Textfenster steht jetzt „Wir treffen uns morgen um acht.“"></div>
+<p class="klein" lang="en">Simulated, computer-generated images.</p><p class="klein" lang="de">Nachgestellt, Bilder am Computer erzeugt.</p>
+<div class="felder" id="download">
+<div class="feld"><img src="bilder/icon.png" alt=""><div><h3>LocDict</h3><p lang="en">For your Mac. Free. No account, no ads.</p><p lang="de">Für Ihren Mac. Kostenlos. Kein Konto, keine Werbung.</p><a class="knopf" href="https://github.com/locdict/locdict/releases/latest/download/LocDict.dmg"><span lang="en">Download</span><span lang="de">Laden</span></a><p class="handy" lang="en">Open this page on your Mac to download.</p><p class="handy" lang="de">Zum Laden öffnen Sie diese Seite an Ihrem Mac.</p></div></div>
+<div class="feld"><div><h3><span lang="en">Free and open source</span><span lang="de">Frei und Open Source</span></h3><p lang="en">The complete program code is public. You’re free to use, change, and share it.</p><p lang="de">Der vollständige Programmtext ist öffentlich. Sie dürfen ihn nutzen, ändern und weitergeben.</p><a class="knopf zweit" href="https://github.com/locdict/locdict"><span lang="en">View the source code</span><span lang="de">Zum Quelltext</span></a></div></div>
+</div>
+<p class="klein" lang="en">For Macs with an Apple chip and macOS 26 or later. <a style="text-decoration:underline" href="#mac">Will it run on my Mac?</a></p><p class="klein" lang="de">Für Macs mit Apple-Chip ab macOS 26. <a style="text-decoration:underline" href="#mac">Läuft das auf meinem Mac?</a></p>
+<section>
+<h2><span lang="en">Everything stays on your Mac.</span><span lang="de">Alles lokal!</span></h2>
+<p lang="en">Your Mac does all the speech-to-text itself. The app never sends your voice or text over the internet, and it doesn’t save recordings or anything you dictate.</p><p lang="de">Ihr Mac wandelt Ihre Sprache selbst in Text um. Die App schickt weder Ihre Stimme noch Ihren Text ins Internet, und sie speichert keine Aufnahmen und keine diktierten Texte.</p>
+<div class="drei">
+<div><h3><span lang="en">Writes where you work</span><span lang="de">Schreibt, wo Sie arbeiten</span></h3><p lang="en">The text appears where your cursor blinks: in your email, your letter or your message.</p><p lang="de">Der Text erscheint dort, wo Ihre Schreibmarke blinkt: in der E-Mail, im Brief oder in der Nachricht.</p></div>
+<div><h3><span lang="en">One key is enough</span><span lang="de">Eine Taste genügt</span></h3><p lang="en">You hold it for as long as you speak. If you prefer, change it in the settings: press once to start, once to stop.</p><p lang="de">Sie halten sie, solange Sie sprechen. Wenn Ihnen das lieber ist, stellen Sie in den Einstellungen um: einmal drücken zum Starten, einmal zum Beenden.</p></div>
+<div><h3><span lang="en">Add your own terms</span><span lang="de">Merkt sich Ihre Fachwörter</span></h3><p lang="en">If the app keeps getting a word wrong, add it to a list once. From then on the app replaces it by itself.</p><p lang="de">Schreibt die App ein Wort immer wieder falsch, tragen Sie es einmal in eine Liste ein. Danach ersetzt die App es von selbst.</p></div>
+</div>
+</section>
+<section id="howto">
+<h2><span lang="en">How it works</span><span lang="de">So geht es</span></h2>
+<div class="paar">
+<div><ol lang="en"><li><b>Hold the right Option key (⌥).</b> Before that, click where the text should go. The Option key is the second key to the right of the space bar.</li><li><b>Speak.</b> Say your sentence at your normal pace. A small “Recording…” indicator appears.</li><li><b>Let go.</b> After a moment your text is there. If you have not allowed inserting text, press ⌘ and V.</li></ol><ol lang="de"><li><b>Rechte Wahltaste (⌥) halten.</b> Klicken Sie vorher dorthin, wo der Text stehen soll. Die Wahltaste ist rechts von der Leertaste die zweite Taste.</li><li><b>Sprechen.</b> Sagen Sie Ihren Satz in normalem Tempo. Eine kleine Anzeige meldet „Nimmt auf …“.</li><li><b>Loslassen.</b> Nach einem Augenblick steht Ihr Text da. Haben Sie das Einfügen nicht erlaubt, drücken Sie ⌘ und V.</li></ol></div>
+<figure class="foto"><a lang="en" href="bilder/probediktat-en.png"><img class="bild" src="bilder/probediktat-en.png" alt="The LocDict window during setup, step “Try It Out”: hold the dictation key, say a sentence, let go of the key"></a><a lang="de" href="bilder/probediktat-de.png"><img class="bild" src="bilder/probediktat-de.png" alt="Das Fenster von LocDict bei der Einrichtung, Schritt „Probediktat“: Diktiertaste halten, einen Satz sprechen, Taste loslassen"></a><figcaption><span lang="en">The app’s window: you try it out while setting it up.</span><span lang="de">Das Fenster der App: Beim Einrichten probieren Sie es gleich aus.</span></figcaption></figure>
+</div>
+</section>
+<section id="mac">
+<h2><span lang="en">Will it run on my Mac?</span><span lang="de">Läuft das auf meinem Mac?</span></h2>
+<p lang="en">Click the Apple logo in the top left corner of your screen, then <b>About This Mac</b>.</p><p lang="de">Klicken Sie oben links am Bildschirm auf den Apfel und dann auf <b>Über diesen Mac</b>.</p>
+<ul class="geraete" lang="en"><li><b>Chip</b><span>“Apple”, e.g. Apple&nbsp;M2</span></li><li><b>macOS</b><span>26 or later</span></li></ul><ul class="geraete" lang="de"><li><b>Chip</b><span>„Apple“, z.&nbsp;B. Apple&nbsp;M2</span></li><li><b>macOS</b><span>26 oder höher</span></li></ul>
+<p class="klein" lang="en">Tested on a MacBook Pro (M5 Max) with macOS 27.3 and a Mac mini (M2) with macOS 27, dictating in German; we have briefly tried English. We have not yet tried other languages, other Macs or macOS 26. LocDict does not run on Macs with an Intel processor.</p><p class="klein" lang="de">Getestet auf einem MacBook Pro (M5 Max) mit macOS 27.3 und einem Mac mini (M2) mit macOS 27, diktiert auf Deutsch; Englisch haben wir kurz erprobt. Andere Sprachen, andere Macs und macOS 26 haben wir noch nicht ausprobiert. Auf Macs mit Intel-Prozessor läuft LocDict nicht.</p>
+</section>
+<section id="install">
+<h2><span lang="en">Install</span><span lang="de">Installieren</span></h2>
+<ol lang="en"><li><b>Download and open.</b> Click <a style="color:var(--gelb)" href="https://github.com/locdict/locdict/releases/latest/download/LocDict.dmg">Download</a>. Then double-click <b>LocDict.dmg</b> in your Downloads folder.</li><li><b>Drag it to Applications.</b> In the small window, drag LocDict onto the <b>Applications</b> folder.</li><li><b>Open it once.</b> Double-click LocDict in Applications. Your Mac stops it and says that Apple could not check it. This message is expected here. It appears because we have not submitted the app to Apple for checking. Click <b>Done</b>, not “Move to Trash”.</li><li><b>Allow it.</b> Apple menu → System Settings → Privacy &amp; Security. Scroll all the way down, click <b>Open Anyway</b> next to LocDict and confirm, possibly with your Mac password. If the button is missing, open LocDict once more.</li><li><b>Set it up.</b> The LocDict window takes you through three steps: allow the microphone, allow inserting text, try it out. On macOS 27.3 or later, the second permission is called “System &amp; App Protection Override”, and your Mac shows red warnings. Apple uses this name for any app that types for you in other apps. Choose “Override System Protections”, not “Choose Apps”, and confirm with <b>OK</b>. The LocDict window shows each step. After that you find LocDict as a small microphone at the top right of the screen.</li></ol><ol lang="de"><li><b>Laden und öffnen.</b> Klicken Sie auf <a style="color:var(--gelb)" href="https://github.com/locdict/locdict/releases/latest/download/LocDict.dmg">Laden</a>. Klicken Sie danach im Ordner „Downloads“ doppelt auf <b>LocDict.dmg</b>.</li><li><b>In „Programme“ ziehen.</b> Ziehen Sie LocDict in dem kleinen Fenster auf den Ordner <b>Applications</b> (das ist Ihr Ordner „Programme“).</li><li><b>Einmal öffnen.</b> Klicken Sie in „Programme“ doppelt auf LocDict. Ihr Mac hält die App an und meldet, dass Apple sie nicht überprüfen konnte. Diese Meldung ist hier zu erwarten. Sie kommt, weil wir die App nicht bei Apple zur Prüfung eingereicht haben. Klicken Sie auf <b>Fertig</b>, nicht auf „In den Papierkorb legen“.</li><li><b>Erlauben.</b> Apfel oben links → Systemeinstellungen → Datenschutz &amp; Sicherheit: nach ganz unten scrollen, bei LocDict auf <b>Dennoch öffnen</b> klicken und bestätigen, eventuell mit Ihrem Mac-Passwort. Fehlt der Knopf, öffnen Sie LocDict noch einmal.</li><li><b>Einrichten.</b> Das Fenster von LocDict führt Sie durch drei Schritte: Mikrofon erlauben, Text einfügen erlauben, Probediktat. Ab macOS 27.3 heißt die zweite Erlaubnis „Umgehen von Schutzfunktionen für System und Apps“, und Ihr Mac warnt in roter Schrift. So heißt sie bei Apple für jede App, die in anderen Programmen für Sie tippt. Wählen Sie dort „Schutzfunktionen des Systems umgehen“, nicht „Apps“, und bestätigen Sie mit <b>OK</b>. Das Fenster von LocDict zeigt jeden Schritt. Danach finden Sie LocDict als kleines Mikrofon oben rechts am Bildschirm.</li></ol>
+<p lang="en">Detailed instructions: <a href="https://github.com/locdict/locdict#readme">read them on GitHub</a></p><p lang="de">Jeder Schritt ausführlich: <a href="https://github.com/locdict/locdict/blob/main/README.de.md">Anleitung auf GitHub</a></p>
+</section>
+<section>
+<details><summary><h3><span lang="en">What can the app access?</span><span lang="de">Was darf die App?</span></h3></summary><div class="inhalt" lang="en"><p><b>Microphone:</b> the app listens only while you dictate, and for a split second afterwards, so your last word doesn’t get cut off.</p><p><b>Inserting text:</b> LocDict reads the text field at your cursor and types your dictation there. Without this permission you paste the text yourself with ⌘ and V. On macOS 27.3 or later, the permission is called “System &amp; App Protection Override”, and your Mac shows red warnings. Apple uses this name for any app that types for you in other apps.</p><p><b>Internet:</b> the app connects to the internet only to download a speech model, from huggingface.co: when you click “Download”, or when the model you use is missing. After that, dictation works offline. Your Mac downloads Apple’s language pack directly from Apple.</p><p><b>Your text:</b> the latest dictated text stays in memory until you quit the app, so that you can copy it again.</p></div><div class="inhalt" lang="de"><p><b>Mikrofon:</b> Die App hört nur zu, während Sie diktieren, und einen Wimpernschlag danach, damit das letzte Wort ganz ankommt.</p><p><b>Text einfügen:</b> LocDict liest das Textfeld an Ihrer Schreibmarke und tippt dort Ihr Diktat hinein. Ohne diese Erlaubnis fügen Sie den Text selbst mit ⌘ und V ein. Ab macOS 27.3 heißt die Erlaubnis „Umgehen von Schutzfunktionen für System und Apps“, und Ihr Mac warnt in roter Schrift. So heißt sie bei Apple für jede App, die in anderen Programmen für Sie tippt.</p><p><b>Internet:</b> Die App geht nur ins Internet, um ein Sprachmodell zu laden, von huggingface.co: wenn Sie auf „Laden“ klicken oder wenn das verwendete Modell fehlt. Danach diktieren Sie auch ohne Internet. Das Sprachpaket für das Modell von Apple lädt Ihr Mac selbst, von Apple.</p><p><b>Ihr Text:</b> Der letzte diktierte Text bleibt im Arbeitsspeicher, bis Sie die App beenden, damit Sie ihn noch einmal kopieren können.</p></div></details>
+<details><summary><h3><span lang="en">What is a speech model?</span><span lang="de">Was ist ein Sprachmodell?</span></h3></summary><div class="inhalt" lang="en"><p>It is the part that turns speech into text. You start with Apple’s model, which is part of macOS. If the line “Apple” in the LocDict window says “Language pack missing”, click <b>Download</b> there and wait. If you like, you can download others in the app; the one we recommend, Cohere Transcribe 2.0 Nano, takes about 0.5 GB.</p></div><div class="inhalt" lang="de"><p>Das ist der Teil, der Sprache in Text umwandelt. Sie beginnen mit dem Modell von Apple, es gehört zu macOS. Steht im Fenster von LocDict in der Zeile „Apple“ „Sprachpaket fehlt“, klicken Sie dort auf <b>Laden</b> und warten Sie. Wenn Sie möchten, laden Sie in der App weitere; das von uns empfohlene, Cohere Transcribe 2.0 Nano, ist etwa 0,5 GB groß.</p></div></details>
+<details><summary><h3><span lang="en">Why does my Mac show a warning?</span><span lang="de">Warum warnt mein Mac?</span></h3></summary><div class="inhalt" lang="en"><p>We did not submit the app to Apple for checking, because Apple requires a paid developer account for that. The warning does not mean that something is wrong with the app. The complete program code is public: <b><a href="https://github.com/locdict/locdict">github.com/locdict/locdict</a></b></p></div><div class="inhalt" lang="de"><p>Wir haben die App nicht bei Apple zur Prüfung eingereicht, weil Apple dafür ein kostenpflichtiges Entwicklerkonto verlangt. Die Meldung heißt nicht, dass etwas mit der App nicht stimmt. Der vollständige Programmtext ist öffentlich: <b><a href="https://github.com/locdict/locdict">github.com/locdict/locdict</a></b></p></div></details>
+<details><summary><h3><span lang="en">How do I remove it?</span><span lang="de">Wie entferne ich es?</span></h3></summary><div class="inhalt" lang="en"><p>If <b>Open at login</b> is turned on in the settings under “General”, turn it off first. Then click the small microphone at the top of the screen and <b>Quit</b>. Drag LocDict from Applications to the Trash. Your settings and the downloaded speech models stay on your Mac until you remove them as well: <a href="https://github.com/locdict/locdict#remove">how to free up space</a></p></div><div class="inhalt" lang="de"><p>Ist in den Einstellungen unter „Allgemein“ der Schalter <b>Bei Anmeldung starten</b> eingeschaltet, schalten Sie ihn zuerst aus. Klicken Sie dann oben am Bildschirm auf das kleine Mikrofon und auf <b>Beenden</b>. Ziehen Sie LocDict aus „Programme“ in den Papierkorb. Ihre Einstellungen und die geladenen Sprachmodelle bleiben auf dem Mac, bis Sie auch sie entfernen: <a href="https://github.com/locdict/locdict/blob/main/README.de.md#entfernen">So geben Sie den Platz frei</a></p></div></details>
+</section>
+</main>
+<footer><div class="breit">
+<p lang="en">Some images are simulated. Mac, MacBook and macOS belong to Apple. LocDict is independent and not affiliated with Apple.</p><p lang="de">Bilder teils nachgestellt. Mac, MacBook und macOS gehören Apple. LocDict ist unabhängig und nicht mit Apple verbunden.</p>
+</div></footer>
+<script>
+document.querySelectorAll('.sprache button').forEach(function(b){b.addEventListener('click',function(){
+  var l=b.dataset.l;document.body.className=l;document.documentElement.lang=l;
+  document.title=l==='de'?'LocDict – Ihr Mac schreibt, was Sie sagen':'LocDict – Your Mac types what you say';
+  document.querySelectorAll('.sprache button').forEach(function(x){x.setAttribute('aria-pressed',x===b);});
+});});
+</script>
+</body>
+</html>
